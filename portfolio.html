@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Abdullah A — AI &amp; Python Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid-bg"></div>
+<canvas id="particles-canvas"></canvas>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-logo"><span class="nav-logo-dot"></span>Abdullah.A</a>
+  <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#project">Projects</a></li>
+    <li><a href="#certifications">Certs</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-badge">Open to Work</div>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mob-nav" id="mobNav">
+  <a href="#hero">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+  <a href="#project">Projects</a><a href="#certifications">Certifications</a>
+  <a href="#research">Research</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</div>
+<main class="page-wrapper">
+
+<!-- HERO -->
+<section id="hero">
+  <div>
+    <div class="hero-tag"><span class="hero-tag-dot"></span>B.Tech AI &amp; Data Science · 2022–2026</div>
+    <h1 class="hero-name">Abdullah <span class="accent">A</span></h1>
+    <p class="hero-role">AI <strong>&amp;</strong> Python Developer</p>
+    <p class="hero-desc">
+      <strong>AI &amp; Python Developer</strong> specializing in Computer Vision, Generative AI, NLP and Intelligent Automation.<br/><br/>
+      Passionate about building intelligent systems that combine machine learning, emotion recognition and personalized user experiences.
+    </p>
+    <div class="hero-btns">
+      <a href="#project" class="btn btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        View Project
+      </a>
+      <a href="https://github.com/imdullah007" target="_blank" class="btn btn-ghost">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg> GitHub
+      </a>
+      <a href="https://www.linkedin.com/in/imdullah007" target="_blank" class="btn btn-ghost">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg> LinkedIn
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div><span class="stat-num">8.16</span><div class="stat-lbl">CGPA</div></div>
+      <div><span class="stat-num">2</span><div class="stat-lbl">Internships</div></div>
+      <div><span class="stat-num">1</span><div class="stat-lbl">Research Paper</div></div>
+      <div><span class="stat-num">8</span><div class="stat-lbl">Certifications</div></div>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <div class="photo-wrap">
+      <div class="photo-rings"><span></span><span></span><span></span></div>
+      <div class="photo-bracket tl"></div><div class="photo-bracket tr"></div>
+      <div class="photo-bracket bl"></div><div class="photo-bracket br"></div>
+      <img class="photo-img" src="images/suit.png" alt="Abdullah A — AI &amp; Python Developer"/>
+      <div class="photo-badge">AI &amp; Python Developer</div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-inner">
+    <div class="ticker-item">Python</div><div class="ticker-item">Generative AI</div>
+    <div class="ticker-item">CNN</div><div class="ticker-item">OpenCV</div>
+    <div class="ticker-item">TensorFlow</div><div class="ticker-item">Flask</div>
+    <div class="ticker-item">NLP</div><div class="ticker-item">Computer Vision</div>
+    <div class="ticker-item">RPA</div><div class="ticker-item">MySQL</div>
+    <div class="ticker-item">Emotion AI</div><div class="ticker-item">Machine Learning</div>
+    <div class="ticker-item">Python</div><div class="ticker-item">Generative AI</div>
+    <div class="ticker-item">CNN</div><div class="ticker-item">OpenCV</div>
+    <div class="ticker-item">TensorFlow</div><div class="ticker-item">Flask</div>
+    <div class="ticker-item">NLP</div><div class="ticker-item">Computer Vision</div>
+    <div class="ticker-item">RPA</div><div class="ticker-item">MySQL</div>
+    <div class="ticker-item">Emotion AI</div><div class="ticker-item">Machine Learning</div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="about-grid">
+    <div class="about-text">
+      <div class="section-label"><span>01</span> About</div>
+      <h2 class="section-title">Professional <span class="accent">Profile</span></h2>
+      <div class="reveal">
+        <p>I am <strong>Abdullah A</strong>, an AI &amp; Python Developer based in Thiruthuraipoondi, Tamil Nadu, India. I architect and deploy end-to-end intelligent systems at the intersection of <strong>computer vision, deep learning, and natural language processing</strong>.</p>
+        <p>My core expertise spans <strong>Python development</strong>, <strong>CNN-based facial recognition</strong> with OpenCV and TensorFlow, full-stack AI application deployment with Flask, and <strong>Generative AI</strong> framework integration. I build systems that are not just functional — they are intelligent, adaptive and production-ready.</p>
+        <p>As a <strong>published researcher</strong> in IJEDR (Vol. 14, Issue 1, March 2026), my work focuses on emotion-aware conversational agents — systems that understand not just what users say, but how they feel. Combined with hands-on enterprise exposure through two internships, I bring both research depth and industry awareness to every project.</p>
+        <p>I have earned <strong>9+ professional certifications</strong> from IBM SkillsBuild, ServiceNow, UiPath, Microsoft, and Orbit AI Technologies — reflecting a relentless commitment to mastering the latest AI and automation technologies.</p>
+      </div>
+      <div class="education-container">
+        <div class="section-label reveal"><span>Education</span></div>
+        <div class="education-list">
+          <div class="reveal education-card">
+            <div class="education-line"></div>
+            <div class="education-date">2022 – 2026</div>
+            <div class="education-title">B.Tech — Artificial Intelligence &amp; Data Science</div>
+            <div class="education-location">Thiruthuraipoondi, Thiruvarur, Tamil Nadu</div>
+            <span class="education-badge">CGPA 8.16</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="about-photo-col reveal" style="transition-delay:0.2s">
+      <div class="meta-cards">
+        <div class="meta-card"><div class="mc-label">Current Role</div><div class="mc-value">AI &amp; Python Developer</div><div class="mc-sub">Open to internships &amp; full-time roles</div></div>
+        <div class="meta-card"><div class="mc-label">Degree</div><div class="mc-value">B.Tech AI &amp; Data Science</div><div class="mc-sub">2022–2026 · CGPA 8.16</div></div>
+        <div class="meta-card"><div class="mc-label">Location</div><div class="mc-value">Thiruthuraipoondi, Tamil Nadu</div><div class="mc-sub">Thiruvarur District, India</div></div>
+        <div class="meta-card"><div class="mc-label">Email</div><div class="mc-value" style="font-family:'JetBrains Mono';font-size:0.78rem;">ttpabdullah007@gmail.com</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section" style="padding-top:2rem;">
+  <div class="section-label reveal"><span>02</span> Skills</div>
+  <h2 class="section-title reveal">Core <span class="accent">Technologies</span></h2>
+  <p class="section-sub reveal">Specialized tools and frameworks for building intelligent, production-ready AI systems.</p>
+  <div class="skills-grid">
+    <div class="skill-card reveal"><span class="skill-icon">🐍</span><div class="skill-name">Python</div><div class="skill-type">Primary Language</div></div>
+    <div class="skill-card reveal" style="transition-delay:0.05s"><span class="skill-icon">👁️</span><div class="skill-name">Computer Vision</div><div class="skill-type">AI Domain</div></div>
+    <div class="skill-card reveal" style="transition-delay:0.1s"><span class="skill-icon">📷</span><div class="skill-name">OpenCV</div><div class="skill-type">Vision Library</div></div>
+    <div class="skill-card reveal" style="transition-delay:0.15s"><span class="skill-icon">🧠</span><div class="skill-name">CNN</div><div class="skill-type">Deep Learning</div></div>
+    <div class="skill-card reveal" style="transition-delay:0.2s"><span class="skill-icon">⚡</span><div class="skill-name">TensorFlow</div><div class="skill-type">ML Framework</div></div>
+    <div class="skill-card reveal" style="transition-delay:0.25s"><span class="skill-icon">💬</span><div class="skill-name">NLP</div><div class="skill-type">Language AI</div></div>
+    <div class="skill-card reveal" style="transition-delay:0.3s"><span class="skill-icon">🌶️</span><div class="skill-name">Flask</div><div class="skill-type">Web Framework</div></div>
+    <div class="skill-card reveal" style="transition-delay:0.35s"><span class="skill-icon">🤖</span><div class="skill-name">Generative AI</div><div class="skill-type">AI Domain</div></div>
+    <div class="skill-card reveal" style="transition-delay:0.4s"><span class="skill-icon">🗄️</span><div class="skill-name">MySQL</div><div class="skill-type">Database</div></div>
+    <div class="skill-card reveal" style="transition-delay:0.45s"><span class="skill-icon">🌐</span><div class="skill-name">HTML / CSS / JS</div><div class="skill-type">Frontend</div></div>
+    <div class="skill-card reveal" style="transition-delay:0.5s"><span class="skill-icon">⚙️</span><div class="skill-name">UiPath RPA</div><div class="skill-type">Automation</div></div>
+    <div class="skill-card reveal" style="transition-delay:0.55s"><span class="skill-icon">☁️</span><div class="skill-name">ServiceNow</div><div class="skill-type">ITSM Platform</div></div>
+  </div>
+</section>
+
+<!-- PROJECT -->
+<section id="project" class="section">
+  <div class="section-label reveal"><span>03</span> Projects</div>
+  <h2 class="section-title reveal">Featured <span class="accent">Project</span></h2>
+  <p class="section-sub reveal">An intelligent AI-powered platform combining real-time emotion recognition with personalized entertainment recommendations.</p>
+  <div class="project-card reveal">
+    <div class="project-header">
+      <div class="project-info">
+        <span class="project-badge">Flagship Project · 2026</span>
+        <h3 class="project-title">Emotion-Aware Entertainment System</h3>
+        <p class="project-desc">An AI-powered entertainment platform that detects facial emotions in real time using CNN and OpenCV. The system recommends music, games and chatbot interactions based on the user's detected emotional state — creating a truly personalized and adaptive user experience.</p>
+        <div class="tech-tags">
+          <span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">TensorFlow</span>
+          <span class="tag">CNN</span><span class="tag">Flask</span><span class="tag">HTML/CSS/JS</span>
+          <span class="tag">MySQL</span>
+        </div>
+      </div>
+      <div class="project-img" data-lightbox="images/lightbox_12.jpeg">
+        <img src="images/image_13.jpeg" alt="Emotion-Aware Entertainment System — Application Home"/>
+        <div class="project-img-overlay"><span class="expand-btn">⤢ View Screenshot</span></div>
+      </div>
+    </div>
+    <div class="project-modules">
+      <div class="module"><div class="module-icon">😊</div><div class="module-name">Emotion Detection</div><div class="module-desc">Real-time CNN + OpenCV pipeline classifying 7 emotional states via live webcam feed.</div></div>
+      <div class="module"><div class="module-icon">🎵</div><div class="module-name">Music Recommendations</div><div class="module-desc">Emotion-mapped music suggestions adapting dynamically to the user's current emotional state.</div></div>
+      <div class="module"><div class="module-icon">🎮</div><div class="module-name">Game Recommendation</div><div class="module-desc">AI-driven game &amp; chess suggestions personalized to user mood for optimal engagement.</div></div>
+      <div class="module"><div class="module-icon">💬</div><div class="module-name">Chatbot Interaction</div><div class="module-desc">Emotion-aware conversational agent tailoring responses based on detected behavioral status.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="section">
+  <div class="section-label reveal"><span>04</span> Certifications</div>
+  <h2 class="section-title reveal">Professional <span class="accent">Certifications</span></h2>
+  <p class="section-sub reveal">8 certifications from IBM, ServiceNow, UiPath, Microsoft and Orbit AI Technologies — continuous commitment to AI excellence.</p>
+  <div class="certs-grid">
+
+    <!-- 1. IBM Featured -->
+    <div class="cert-card featured reveal">
+      <div class="cert-img-wrap" data-lightbox="images/lightbox_11.jpeg">
+        <img src="images/image_12.jpeg" alt="IBM SkillsBuild — Generative AI in Action"/>
+        <div class="cert-img-overlay"><span class="view-cert-btn">⤢ View Certificate</span></div>
+      </div>
+      <div class="cert-body">
+        <div class="cert-org">IBM SkillsBuild</div>
+        <div class="cert-name">Generative AI in Action</div>
+        <div class="cert-meta">
+          <div class="cert-row"><span class="cert-lbl">Issued</span><span class="cert-val">September 27, 2025</span></div>
+          <div class="cert-row"><span class="cert-lbl">Issued By</span><span class="cert-val">IBM SkillsBuild</span></div>
+          <div class="cert-row"><span class="cert-lbl">Badge</span><span class="cert-val">IBM Digital Badge — Generative AI in Action</span></div>
+        </div>
+        <div class="cert-cred">Verify: credly.com/badges/cceb0a89-5ad9-4416-be65-9f7310398480</div>
+      </div>
+    </div>
+
+    <!-- 2. Orbit AI — NEWEST -->
+    <div class="cert-card reveal" style="transition-delay:0.06s">
+      <span class="cert-new">Newest</span>
+      <div class="cert-img-wrap" data-lightbox="images/lightbox_10.jpeg">
+        <img src="images/image_11.jpeg" alt="Orbit AI Technologies — Python Automation &amp; AI Basics"/>
+        <div class="cert-img-overlay"><span class="view-cert-btn">⤢ View</span></div>
+      </div>
+      <div class="cert-body">
+        <div class="cert-org">Orbit AI Technologies · MSME · EGAC · IAF Certified</div>
+        <div class="cert-name">Python Automation &amp; AI Basics</div>
+        <div class="cert-meta">
+          <div class="cert-row"><span class="cert-lbl">Issued</span><span class="cert-val">June 6, 2026</span></div>
+          <div class="cert-row"><span class="cert-lbl">Duration</span><span class="cert-val">Dec 8, 2025 – Jun 6, 2026 (6 Months)</span></div>
+          <div class="cert-row"><span class="cert-lbl">Cert ID</span><span class="cert-val">ORB25A15554</span></div>
+          <div class="cert-row"><span class="cert-lbl">Location</span><span class="cert-val">Pulivalam, Thiruvarur, Tamil Nadu</span></div>
+          <div class="cert-row"><span class="cert-lbl">Signed By</span><span class="cert-val">Ramya Sekar (CEO) &amp; Rameshkumar Kaliyamurthy (Founder)</span></div>
+        </div>
+        <div class="cert-cred">orbitaitechnologies.com · ID: ORB25A15554</div>
+      </div>
+    </div>
+
+    <!-- 3. ServiceNow -->
+    <div class="cert-card reveal" style="transition-delay:0.12s">
+      <div class="cert-img-wrap" data-lightbox="images/lightbox_9.jpeg">
+        <img src="images/image_10.jpeg" alt="ServiceNow Micro-Certification"/>
+        <div class="cert-img-overlay"><span class="view-cert-btn">⤢ View</span></div>
+      </div>
+      <div class="cert-body">
+        <div class="cert-org">ServiceNow</div>
+        <div class="cert-name">Micro-Certification — Welcome to ServiceNow</div>
+        <div class="cert-meta">
+          <div class="cert-row"><span class="cert-lbl">Issued</span><span class="cert-val">August 28, 2025</span></div>
+          <div class="cert-row"><span class="cert-lbl">Type</span><span class="cert-val">Micro-Certification</span></div>
+          <div class="cert-row"><span class="cert-lbl">Authority</span><span class="cert-val">Jayney Howson, SVP Global Learning</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. UiPath -->
+    <div class="cert-card reveal" style="transition-delay:0.18s">
+      <div class="cert-img-wrap" data-lightbox="images/lightbox_8.jpeg">
+        <img src="images/image_9.jpeg" alt="UiPath RPA Foundation"/>
+        <div class="cert-img-overlay"><span class="view-cert-btn">⤢ View</span></div>
+      </div>
+      <div class="cert-body">
+        <div class="cert-org">UiPath · Naan Mudhalvan</div>
+        <div class="cert-name">Robotic Process Automation Foundation Course</div>
+        <div class="cert-meta">
+          <div class="cert-row"><span class="cert-lbl">Issued</span><span class="cert-val">October 26, 2024</span></div>
+          <div class="cert-row"><span class="cert-lbl">Type</span><span class="cert-val">Diploma of Completion</span></div>
+          <div class="cert-row"><span class="cert-lbl">Authority</span><span class="cert-val">Hedley Potts, VP Customer Experience, UiPath</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. AI Fluency -->
+    <div class="cert-card reveal" style="transition-delay:0.24s">
+      <div class="cert-img-wrap" data-lightbox="images/lightbox_7.jpeg">
+        <img src="images/image_8.jpeg" alt="AI Fluency — All About AI"/>
+        <div class="cert-img-overlay"><span class="view-cert-btn">⤢ View</span></div>
+      </div>
+      <div class="cert-body">
+        <div class="cert-org">Naan Mudhalvan · Microsoft · Infispark Foundation</div>
+        <div class="cert-name">AI Fluency — All About AI</div>
+        <div class="cert-meta">
+          <div class="cert-row"><span class="cert-lbl">Completed</span><span class="cert-val">December 7, 2023</span></div>
+          <div class="cert-row"><span class="cert-lbl">Partner</span><span class="cert-val">Microsoft · Infispark Foundation</span></div>
+          <div class="cert-row"><span class="cert-lbl">Program</span><span class="cert-val">Naan Mudhalvan, Govt. of Tamil Nadu</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. Speech Recognition -->
+    <div class="cert-card reveal" style="transition-delay:0.3s">
+      <div class="cert-img-wrap" data-lightbox="images/lightbox_6.jpeg">
+        <img src="images/image_7.jpeg" alt="Speech Recognition Techniques"/>
+        <div class="cert-img-overlay"><span class="view-cert-btn">⤢ View</span></div>
+      </div>
+      <div class="cert-body">
+        <div class="cert-org">GUVI · Naan Mudhalvan · TN Skill Development Corp</div>
+        <div class="cert-name">Speech Recognition Techniques</div>
+        <div class="cert-meta">
+          <div class="cert-row"><span class="cert-lbl">Issued</span><span class="cert-val">October 5, 2025</span></div>
+          <div class="cert-row"><span class="cert-lbl">Cert No</span><span class="cert-val">NME2425EAU29252362331</span></div>
+          <div class="cert-row"><span class="cert-lbl">Reg No</span><span class="cert-val">822622243001</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7. Microsoft Office -->
+    <div class="cert-card reveal" style="transition-delay:0.36s">
+      <div class="cert-img-wrap" data-lightbox="images/lightbox_5.jpeg">
+        <img src="images/image_6.jpeg" alt="Microsoft Office Essentials"/>
+        <div class="cert-img-overlay"><span class="view-cert-btn">⤢ View</span></div>
+      </div>
+      <div class="cert-body">
+        <div class="cert-org">Microsoft · TN Skill Development Corporation</div>
+        <div class="cert-name">Microsoft Office Essentials</div>
+        <div class="cert-meta">
+          <div class="cert-row"><span class="cert-lbl">Issued</span><span class="cert-val">June 22, 2025</span></div>
+          <div class="cert-row"><span class="cert-lbl">Cert No</span><span class="cert-val">NMO2324EAU22462362331</span></div>
+          <div class="cert-row"><span class="cert-lbl">Reg No</span><span class="cert-val">822622243001</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8. Python GenAI -->
+    <div class="cert-card cert-card-last reveal" style="transition-delay:0.42s">
+      <div class="cert-img-wrap" data-lightbox="images/lightbox_4.jpeg">
+        <img src="images/image_5.jpeg" alt="Python with GenAI Course"/>
+        <div class="cert-img-overlay"><span class="view-cert-btn">⤢ View</span></div>
+      </div>
+      <div class="cert-body">
+        <div class="cert-org">Maanavan UpSkills · Maanavan Learning Center LLP</div>
+        <div class="cert-name">Python with GenAI Course</div>
+        <div class="cert-meta">
+          <div class="cert-row"><span class="cert-lbl">Completed</span><span class="cert-val">June 24, 2025</span></div>
+          <div class="cert-row"><span class="cert-lbl">Cert ID</span><span class="cert-val">MNPY01178HT</span></div>
+          <div class="cert-row"><span class="cert-lbl">Authority</span><span class="cert-val">Sathish Kumar K, CEO &amp; AI Educator</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section id="research" class="section">
+  <div class="section-label reveal"><span>05</span> Research</div>
+  <h2 class="section-title reveal">Research &amp; <span class="accent">Publications</span></h2>
+  <p class="section-sub reveal">Peer-reviewed research published in an international open-access journal advancing emotion-aware AI.</p>
+  <div class="research-card reveal">
+    <div class="research-bg-text">IJEDR</div>
+    <div class="research-journal">International Journal of Engineering Development &amp; Research · Vol 14, Issue 1 · March 2026</div>
+    <h3 class="research-title">Enhanced Emotion-Aware Conversational Agent: Analyzing User Behavioral Status for Tailored Responses in Chatbot Interactions</h3>
+    <div class="research-meta">
+      <div class="rmi"><div class="rmi-l">Paper ID</div><div class="rmi-v ac">IJEDR26A1292</div></div>
+      <div class="rmi"><div class="rmi-l">Published</div><div class="rmi-v">March 31, 2026<br/>Vol. 14 Issue 1</div></div>
+      <div class="rmi"><div class="rmi-l">Impact Factor</div><div class="rmi-v ac">9.37</div></div>
+      <div class="rmi"><div class="rmi-l">ISSN</div><div class="rmi-v">2321-9939<br/>Reg ID: 305548</div></div>
+      <div class="rmi"><div class="rmi-l">Journal</div><div class="rmi-v">IJEDR · Open Access</div></div>
+      <div class="rmi"><div class="rmi-l">Type</div><div class="rmi-v">Peer-Reviewed Intl.</div></div>
+      <div class="rmi"><div class="rmi-l">Indexing</div><div class="rmi-v">Google Scholar · UGC CARE</div></div>
+      <div class="rmi"><div class="rmi-l">Website</div><div class="rmi-v">www.ijedr.org</div></div>
+    </div>
+    <div class="authors-row">
+      <div class="auth lead"><div class="auth-role">Lead Author</div><div class="auth-name">Abdullah A</div></div>
+      <div class="auth"><div class="auth-role">Co-Author</div><div class="auth-name">Mohamed Asim J.</div></div>
+      <div class="auth"><div class="auth-role">Co-Author</div><div class="auth-name">Rohith S.</div></div>
+      <div class="auth"><div class="auth-role">Co-Author</div><div class="auth-name">Javithsha H.</div></div>
+      <div class="auth"><div class="auth-role">Co-Author</div><div class="auth-name">Divya L.</div></div>
+    </div>
+  </div>
+  <div class="research-cert-row reveal">
+    <div class="pub-cert" data-lightbox="images/image_1.jpeg">
+      <img src="images/image_1.jpeg" alt="Abdullah A"/>
+      <div class="pub-cert-lbl">Abdullah A — Click to Expand</div>
+    </div>
+    <div class="research-panel">
+      <div>
+        <div class="research-label-cyan">Research Impact</div>
+        <p class="research-panel-text">This research advances the field of <strong style="color:var(--text);">emotion-aware conversational AI</strong> — enabling systems that respond not just to what users say, but to how they feel. Applications span mental health support, education, entertainment, and customer service.</p>
+      </div>
+      <div>
+        <div class="research-label-cyan">Tech Stack Used</div>
+        <div class="research-tags-wrap">
+          <span class="tag">CNN</span><span class="tag">OpenCV</span><span class="tag">NLP</span>
+          <span class="tag">Flask</span><span class="tag">Python</span><span class="tag">TensorFlow</span>
+        </div>
+      </div>
+      <a href="#contact" class="btn btn-primary research-collab-btn">Research Collaboration →</a>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+  <div class="section-label reveal"><span>06</span> Experience</div>
+  <h2 class="section-title reveal">Work <span class="accent">Experience</span></h2>
+  <p class="section-sub reveal">Hands-on industry exposure across AI &amp; Data Science and game development.</p>
+  <div class="exp-stats reveal">
+    <div class="es"><div class="es-num">2</div><div class="es-lbl">Internships</div></div>
+    <div class="es"><div class="es-num">AI</div><div class="es-lbl">Primary Domain</div></div>
+    <div class="es"><div class="es-num">2024</div><div class="es-lbl">First Internship</div></div>
+    <div class="es"><div class="es-num">2025</div><div class="es-lbl">Latest Role</div></div>
+  </div>
+  <div class="timeline">
+    <div class="tl-item reveal">
+      <div class="tl-dot"></div>
+      <div class="tl-date">2025 <span class="tl-dur">· 1 Month</span></div>
+      <div class="tl-role">Manufacturing Intern</div>
+      <div class="tl-company">NCR Atleos · Chennai, Tamil Nadu</div>
+      <div class="tl-card">
+        <div class="tl-card-line"></div>
+        <div class="tl-tags">
+          <span class="tag">Manufacturing Operations</span>
+          <span class="tag">Production Assembly</span>
+          <span class="tag">Quality Control</span>
+          <span class="tag">SOP Compliance</span>
+          <span class="tag">Workplace Safety</span>
+        </div>
+        <ul class="tl-pts">
+          <li>Assisted in manufacturing and assembly operations for self-service banking and financial technology products.</li>
+          <li>Followed standard operating procedures (SOPs) and safety guidelines to maintain production quality.</li>
+          <li>Participated in quality inspection and testing processes to ensure product reliability.</li>
+          <li>Gained hands-on experience in production workflows, inventory handling, and enterprise manufacturing practices.</li>
+          <li>Collaborated with team members to support efficient manufacturing and operational processes.</li>
+        </ul>
+        <div class="tl-achieve"><div class="tl-achieve-icon">🏢</div><div class="tl-achieve-text">Enterprise exposure at <strong>NCR Atleos</strong> — a global leader in ATM and banking technology.</div></div>
+      </div>
+    </div>
+    <div class="tl-item reveal" style="transition-delay:0.12s">
+      <div class="tl-dot cyan"></div>
+      <div class="tl-date cyan">Aug 5 – 17, 2024 <span class="tl-dur">· 14 Days</span></div>
+      <div class="tl-role">Game Development Intern</div>
+      <div class="tl-company">Let's Gametech · 178/AS Avinashi Road, Coimbatore</div>
+      <div class="tl-card">
+        <div class="tl-card-line cyan"></div>
+        <div class="cert-float" data-lightbox="images/lightbox_1.jpeg">
+          <img src="images/image_2.jpeg" alt="Let's Gametech Internship Certificate"/>
+          <div class="cert-float-lbl">View Certificate</div>
+        </div>
+        <div class="tl-tags">
+          <span class="tag">Game Design</span><span class="tag">Game Development</span>
+          <span class="tag">UI/UX for Games</span><span class="tag">Debugging</span>
+        </div>
+        <ul class="tl-pts">
+          <li>Learned game design fundamentals, coding logic, and how gaming applications are structured under supervision of Mrs. Keerthana Murugesan.</li>
+          <li>Participated in coding tasks, debugging exercises, and testing game features in a hands-on environment.</li>
+          <li>Gained practical exposure to team collaboration and project planning in a tech startup setting.</li>
+        </ul>
+        <div style="clear:both"></div>
+        <div class="tl-achieve cyan">
+          <div class="tl-achieve-icon">🎮</div>
+          <div class="tl-achieve-text">Certified as <strong class="cyan">Diligent, Hardworking and Inquisitive</strong> — Managing Director, Let's Gametech.</div>
+        </div>
+      </div>
+    </div>
+    <div class="tl-item reveal" style="transition-delay:0.24s">
+      <div class="tl-dot red"></div>
+      <div class="tl-date red">October 2024</div>
+      <div class="tl-role">Paper Presentation — 2nd Rank</div>
+      <div class="tl-company">IntraClash 2K24 · Academic Achievement</div>
+      <div class="tl-card">
+        <div class="tl-card-line red"></div>
+        <ul class="tl-pts">
+          <li>Secured 2nd rank among department participants in technical paper presentation.</li>
+          <li>Structured and explained AI/Data Science concepts effectively to a panel of judges and peers.</li>
+        </ul>
+        <div class="tl-achieve red">
+          <div class="tl-achieve-icon">🏆</div>
+          <div class="tl-achieve-text"><strong class="red">2nd Rank</strong> at IntraClash 2K24 paper presentation.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="section-label reveal"><span>07</span> Contact</div>
+  <div class="contact-grid">
+    <div>
+      <h2 class="contact-h reveal">Let's Build<br/><span class="accent">Together.</span></h2>
+      <p class="contact-sub reveal" style="transition-delay:0.08s">Open to AI/ML internships, research collaborations, freelance Python &amp; AI development, and entry-level tech roles.</p>
+      <div class="open-pill reveal" style="transition-delay:0.12s">
+        <div class="open-dot"></div>
+        <div class="open-text"><strong>Currently Open to Work</strong> — Available for internships, full-time roles, research collaborations and freelance AI projects.</div>
+      </div>
+    </div>
+    <div class="contact-sidebar reveal" style="transition-delay:0.2s">
+      <div class="contact-links">
+        <a href="mailto:ttpabdullah007@gmail.com" class="contact-link">
+          <div class="contact-link-left">
+            <div class="contact-link-icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg></div>
+            <div><div class="contact-link-label">Email</div><div class="contact-link-val">ttpabdullah007@gmail.com</div></div>
+          </div>
+          <span class="contact-arrow">→</span>
+        </a>
+        <a href="https://wa.me/919047351200" target="_blank" class="contact-link">
+          <div class="contact-link-left">
+            <div class="contact-link-icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></div>
+            <div><div class="contact-link-label">WhatsApp</div><div class="contact-link-val">+91 9047351200</div></div>
+          </div>
+          <span class="contact-arrow">↗</span>
+        </a>
+        <a href="https://github.com/imdullah007" target="_blank" class="contact-link">
+          <div class="contact-link-left">
+            <div class="contact-link-icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg></div>
+            <div><div class="contact-link-label">GitHub</div><div class="contact-link-val">github.com/imdullah007</div></div>
+          </div>
+          <span class="contact-arrow">↗</span>
+        </a>
+        <a href="https://www.linkedin.com/in/imdullah007" target="_blank" class="contact-link">
+          <div class="contact-link-left">
+            <div class="contact-link-icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></div>
+            <div><div class="contact-link-label">LinkedIn</div><div class="contact-link-val">linkedin.com/in/imdullah007</div></div>
+          </div>
+          <span class="contact-arrow">↗</span>
+        </a>
+        <div class="contact-link">
+          <div class="contact-link-left">
+            <div class="contact-link-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div>
+            <div><div class="contact-link-label">Location</div><div class="contact-link-val">Thiruthuraipoondi, Tamil Nadu</div></div>
+          </div>
+          <span class="contact-arrow">📍</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 <span class="accent">Abdullah A</span></span>
+  <span>AI &amp; Python Developer · Tamil Nadu, India</span>
+  <div class="footer-links">
+    <a href="https://github.com/imdullah007" target="_blank">GitHub ↗</a>
+    <a href="https://www.linkedin.com/in/imdullah007" target="_blank">LinkedIn ↗</a>
+    <a href="https://wa.me/919047351200" target="_blank">WhatsApp ↗</a>
+  </div>
+</footer>
+</main>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lb">
+  <div class="lb-close" id="lbClose">✕ Close</div>
+  <img id="lbImg" src="" alt=""/>
+</div>
+
+<script>
+// Particles
+(function(){
+  const c=document.getElementById('particles-canvas');
+  const ctx=c.getContext('2d');
+  let W,H,pts=[];
+  function resize(){W=c.width=window.innerWidth;H=c.height=window.innerHeight;}
+  resize();window.addEventListener('resize',resize);
+  function mkPt(){return{x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*0.3,vy:(Math.random()-.5)*0.3,r:Math.random()*1.5+0.5,a:Math.random()};}
+  for(let i=0;i<60;i++)pts.push(mkPt());
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    pts.forEach(p=>{
+      p.x+=p.vx;p.y+=p.vy;p.a+=0.003;
+      if(p.x<0||p.x>W)p.vx*=-1;
+      if(p.y<0||p.y>H)p.vy*=-1;
+      const alpha=0.3+0.2*Math.sin(p.a);
+      ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fillStyle=`rgba(125,249,170,${alpha})`;ctx.fill();
+    });
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+// Reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:0.08});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// Mobile nav
+const tog=document.getElementById('navToggle'),mob=document.getElementById('mobNav');
+tog.addEventListener('click',()=>{mob.classList.toggle('open')});
+mob.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mob.classList.remove('open')));
+
+// Lightbox
+const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbClose=document.getElementById('lbClose');
+document.querySelectorAll('[data-lightbox]').forEach(el=>{
+  el.style.cursor='pointer';
+  el.addEventListener('click',()=>{lbImg.src=el.dataset.lightbox;lb.classList.add('active')});
+});
+lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('active')});
+lbClose.addEventListener('click',()=>lb.classList.remove('active'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('active')});
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const t=document.querySelector(a.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'})}
+  });
+});
+
+// Active nav highlight
+const secs=document.querySelectorAll('section[id]');
+window.addEventListener('scroll',()=>{
+  let cur='';
+  secs.forEach(s=>{if(window.scrollY>=s.offsetTop-80)cur=s.id});
+  document.querySelectorAll('.nav-links a').forEach(a=>{
+    const active=a.getAttribute('href')==='#'+cur;
+    a.style.color=active?'var(--accent)':'';
+  });
+});
+</script>
+</body>
+</html>
